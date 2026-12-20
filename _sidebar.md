@@ -1,0 +1,17 @@
+- **Getting Started**
+  - [Home](home.md)
+  - [Quick Start](quick-start.md)
+  - [Installation](installation.md)
+- **Using Sentrix**
+  - [User Guide](user-guide.md)
+  - [Administration](administration.md)
+  - [Troubleshooting](troubleshooting.md)
+  - [FAQ](faq.md)
+- **Support & Releases**
+  - [Support](support.md)
+  - [Release Notes](release-notes.md)
+- **Legal**
+  - [Terms of Service](legal/terms.md)
+  - [Privacy Policy](legal/privacy.md)
+  - [Support Policy](legal/support-policy.md)
+  - [Software License](legal/license.md)

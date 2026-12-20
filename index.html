@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sentrix — Enterprise Data Quality for Databricks. Customer documentation for Marketplace installs."
+    />
+    <title>Sentrix Documentation</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css" />
+    <style>
+      :root {
+        --theme-color: #2563eb;
+      }
+      .app-name-link {
+        font-weight: 700;
+      }
+      .sidebar {
+        padding-top: 0.5rem;
+      }
+      .legal-banner {
+        border: 1px solid #f59e0b;
+        background: #fffbeb;
+        color: #92400e;
+        padding: 0.75rem 1rem;
+        border-radius: 0.5rem;
+        margin: 1rem 0 1.5rem;
+        font-size: 0.9rem;
+      }
+      @media (max-width: 768px) {
+        .sidebar-toggle {
+          background-color: transparent;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">Loading Sentrix documentation…</div>
+    <script>
+      window.$docsify = {
+        name: "Sentrix",
+        nameLink: "#/",
+        repo: "https://github.com/infoservices-dev/sentrix-docs",
+        homepage: "home.md",
+        loadSidebar: true,
+        subMaxLevel: 2,
+        auto2top: true,
+        relativePath: false,
+        notFoundPage: true,
+        search: {
+          placeholder: "Search docs",
+          noData: "No results",
+          depth: 3,
+        },
+      };
+    </script>
+    <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  </body>
+</html>
