@@ -1,5 +1,6 @@
 - **Getting Started**
   - [Home](home.md)
+  - [What Is Sentrix?](product-overview.md)
   - [Quick Start](quick-start.md)
   - [Installation](installation.md)
 - **Using Sentrix**

@@ -1,4 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="6" fill="#2563EB"/>
-  <path d="M8 22V10h4.2c2.4 0 3.9 1.3 3.9 3.3 0 1.4-.7 2.4-1.9 2.9L18 22h-3.2l-3.2-5.2H11V22H8zm3-7.8h1.1c1.1 0 1.7-.5 1.7-1.4s-.6-1.4-1.7-1.4H11v2.8zM19.5 22l3.2-12h3.1L29 22h-3.1l-.5-2.1h-3.3L21.6 22h-2.1zm4.1-4.5h2.3l-1.1-4.2-1.2 4.2z" fill="#fff"/>
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sentrix-hex" x1="18" y1="15" x2="82" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#EFF6FF" />
+  <path d="M50 13L81 31V69L50 87L19 69V31L50 13Z" fill="url(#sentrix-hex)" />
+  <path d="M50 22L73 35.5V64.5L50 78L27 64.5V35.5L50 22Z" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="2.5" />
+  <path d="M29 52H39L45 41L53 60L61 45L65 50H72" stroke="#14B8A6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="72" cy="50" r="4.5" fill="#22C55E" stroke="#FFFFFF" stroke-width="2" />
 </svg>
